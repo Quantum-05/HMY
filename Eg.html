@@ -1,0 +1,328 @@
+<html>
+    <head>
+        
+        <title>My Example</title>
+        <link rel="stylesheet" href="tyr.css">
+        
+    </head>
+   
+    <body style="background-color:navyblue">
+        <h1>MY FIRST HTML PAGE</h1>
+        <hr>
+       
+
+        <nav>
+                <a href="https://suza.ac.tz"><button style="background-color: aqua;" title="visit suza website">Visit Here</button></a>
+                <a href="home.html" target="blank"><button>HOME</button></a></button>
+               
+        </nav>
+        <hr>
+         <p>LET LEARN IT </p>
+         <lab
+    <br>
+    <ul>
+        <b><i>MATUNDA</i></b>
+        <li>NDIZI</li>
+        <li>APPLE</li>
+        <li><del>ORANGE</del></li>
+    </ul>
+    <ol>
+        <b><i>VINYWAJI</i>
+        </b>
+        <li>COFFEE</li>
+        <li>TEA</li>
+        <li>WATER</li>
+    </ol>
+    
+    <ol style="color:darkcyan">
+        <li><b>Animal</b>
+            <ul style="color:darkslategray">
+                <li>Chicken</li>
+                <li>Elephant</li>
+                <li>Dog</li>
+            </ul>
+        </li>
+        <br>
+        <li><b>FOOD</b>
+            <ul style="color:darkslategray">
+                <lI>Pizza</lI>
+                <li>Birian</li>
+                <li>Pilau</li>
+            </ul>
+        </li>
+    </ol>
+
+    <h2 id="g1">GALLERY</h2>
+        <img src="h.png" height="200px" width="200px">
+        <img src="b2.png" height="200px" width="200px">
+
+    <table>
+        <tr>
+        <th>NO</th>
+        <th>SUBJECT</th>
+        <th>TIME</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>MATHEMATIC</td>
+            <td>7:OO AM</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>ENGLISH</td>
+            <td>2:00 AM</td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <div class="but">
+    <h2>Counter Number Of Click</h2>
+    <p id="#w">0</p>
+        <button onclick="count()">Click to count</button>
+        <button onclick="reset()">Reset</button>
+    </div>
+
+    <div class="cot">
+        <h2>Change Color</h2>
+        <br><br>
+        <p id="c"><strong>LET CHANGE IT</strong></p>
+        <button onclick="changColor()">Change</button>
+        <button onclick="retunColor()">Reset Color</button>
+    </div>
+
+    <div class="hide">
+        <h3>Show And Hide  Message</h3>
+        <ul id="hd">WARNING:
+        <li>This device may not cause harmful</li>
+        <li>This device must accept any interference received, including that cause undesired opration</li>
+        </ul>
+        <br>
+        <button onclick="hide()">Hide</button>
+        <button onclick="show()">Show</button>
+    </div>
+
+    <br>
+
+   <div class="input">
+    <input id="N" type="text" placeholder="Enter Name">
+    <button onclick="subimt()">Subimt</button>
+    <p id="es"></p>
+   </div>
+    <br>
+   <div class="std">
+        <label>
+            Enter Name:
+            <input id="n" type="text" placeholder="Full Name">
+        </label>
+        <label>
+            Enter Age:
+            <input id="g" type="number" placeholder="Age">
+        </label>
+        <label>
+            Enter Your Program:
+            <input id="p" type="text" placeholder="Program">
+        </label>
+
+        <button onclick="sm()">Submit</button>
+
+        <p id="nm"></p>
+        <p id="ag"></p>
+        <p id="pm"></p>
+
+   </div>
+
+   <div class="me">
+        <label>
+            Enter text:
+            <input id="ne" type="text" placeholder="Text">
+        </label>
+        <br>
+        <button onclick="co()">ADD</button>
+        <br>
+        <p id="s"></p>
+   </div>
+
+   <div class="s">
+    <h2><strong>SHOP ITEM</strong></h2>
+    <label>
+        Add Items: 
+        <input id="i" type="text" placeholder="Items">
+    </label>
+        <button onclick="Add()">ADD</button>
+    <label>
+        Remove Items:
+        <input id="v" type="text" placeholder="items to be remove">
+    </label>
+        <button id="vn" onclick="mov()">Remove</button>
+        <br>
+        <button onclick="Rem()">RemItem</button>
+    <br>
+    <table>
+        <tr>
+            <th>S/No</th>
+            <th>Items</th>
+        </tr>
+        <tbody id="lk"></tbody>
+    </table>
+    <ul id="lk"></ul>
+   </div>
+
+   <script>
+        let items = [];
+
+        function Add(){
+            let item = document.getElementById("i").value;
+
+            if(item !== ""){
+                items.push(item);
+                document.getElementById("i").value = "";
+            
+            }
+
+                displayItem();
+        }
+
+        function Rem(){
+            items.pop();
+            displayItem();
+            
+        }
+
+        function displayItem(){
+
+            let list = document.getElementById("lk");
+                list.innerHTML = "";
+                items.forEach(function(item, index) {
+        list.innerHTML += 
+                    "<tr>" +
+                    "<td>" + (index + 1) + "</td>" +
+                    "<td>" + item + "</td>" +
+                    "</tr>";
+            });
+        }
+
+        function mov(){
+            
+            let remove = document.getElementById("v").value;
+
+            items = items.filter(function(item){
+                return item !== remove;
+            });
+
+            document.getElementById("v").value = "";
+
+            displayItem();
+
+        }
+
+    </script>
+
+    <script>
+        let countNo = 0;
+        function count(){
+                countNo = countNo+1;
+            document.getElementById("#w").textContent=countNo;
+        }
+
+        function reset(){
+            countNo = 0;
+            document.getElementById("#w").textContent=countNo;
+        }
+
+        function changColor(){
+            document.getElementById("c").style.color="blue";
+        }
+
+        function retunColor(){
+            document.getElementById("c").style.color="";
+        }
+
+        function hide(){
+            document.getElementById("hd").style.display = "none";
+        }
+
+        function show(){
+            document.getElementById("hd").style.display = "";
+        }
+
+        function subimt(){
+            let N;
+            N = document.getElementById("N").value;
+            document.getElementById("es").textContent = "Name: " + N;
+        }
+
+        function sm(){
+            let n;
+            let g;
+            let p;
+
+            n = document.getElementById("n").value;
+            g = document.getElementById("g").value;
+            p = document.getElementById("p").value;
+
+            document.getElementById("nm").textContent = "Name: "+ n;
+            document.getElementById("ag").textContent = "Age: "+ g;
+            document.getElementById("pm").textContent = "Program: "+ p;
+
+            let student = {
+            name: n,
+            age: g,
+            program: p
+
+            }
+
+            console.log(student.name);
+            console.log(student.age);
+            console.log(student.program);
+
+
+        }
+
+        /*let komba = ["Mweusi","chocote","Wekundu"];
+        komba.push("Kijani");
+        komba.pop();
+        komba.unshift("Cat");
+
+        console.log(komba);*/
+        let name = ["Kombo","Saudia"];
+        function co(){
+            let n = document.getElementById("ne").value;
+
+            if(n !== ""){
+                name.push(n);
+            }
+            document.getElementById("s").textContent = name + ", ";
+            document.getElementById("ne").value = " ";
+
+        }
+
+        let D = [1,2,3];
+        D.push(5);
+        console.log(D);
+        D.pop();
+        console.log(D);
+        D.unshift(0);
+        console.log(D);
+        D.shift();
+        console.log(D);
+        console.log("The size of array: "+D.length);
+        console.log(D.includes(2));
+
+        
+
+    </script>
+
+    </body>
+    <footer>
+        <p>&copy; ONE IN ALL WEBSITE </p>
+        <a href="https//:www.google.com">ABOUT US</a>
+         <p><a href="#g1">GALLARY</a></p>
+        <br>
+        
+        
+
+    </footer>
+</html>

@@ -1,0 +1,109 @@
+body{
+    margin:10px;
+    height:100px;
+    
+    
+
+}
+h1{
+    text-align:center;
+    color:whitesmoke;
+    background-image:url(b.png);
+    padding:10px;
+}
+
+h2{
+    margin:10px;
+}
+p{
+    margin:10px;
+}
+
+table{
+    text-align:center;
+    background-color:darkblue;
+    margin:10px;
+}
+
+button{
+    padding:10px;
+    
+}
+
+nav{
+    justify-content:center;
+    margin:10px;
+    display:flex;
+    text-align:center;
+    gap:10px;
+
+
+}
+
+
+
+tr,th{
+    background-color:aliceblue;
+    padding:10px;
+    border:50px;
+
+}
+
+footer{
+    margin:10px;
+    padding:20px;
+    background-color:#2A7B9B;
+    text-align:center;
+    color:whitesmoke;
+    bottom:0;
+
+}
+
+img{
+    margin:10px;
+    padding:0;
+    
+}
+
+.but{
+    
+    padding: 20px;
+    p{
+        margin:5px;
+    }
+
+    button{
+        background-color: aqua;
+        padding: 10px;
+        text-align:center;
+        margin:5px;
+    }
+    
+}
+
+.cot{
+    p{
+        font-size:30px;
+        color:darkcyan;
+    }
+}
+
+.input{
+    p{
+        font-size:50px;
+    }
+}
+
+.s{
+
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 8%, rgba(77, 182, 138, 1) 100%, rgba(87, 199, 133, 1) 100%, rgba(237, 221, 83, 1) 100%);
+    color:azure;
+    text-align: center;
+    h2{
+        color:whitesmoke;
+    }
+}
+
+
+

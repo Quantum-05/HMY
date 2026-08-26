@@ -1,0 +1,54 @@
+<html>
+<head>
+    <title>TRY JS</title>
+</head>
+    <body style="background-color:rgb(91, 107, 107)">
+        <h1>WRITING JS NOW</h1>
+        <h2 id="#1">SAY ANYTHING</h2>
+        <button onclick="TryFunction()">tap here</button>
+        <button onclick="View()">view</button>
+        <img id="#2" src="b.png" height="200px" width="200px">
+
+        <script>
+            console.log("hello world");
+            let name = "BEIFA";
+            let age = 20;
+            
+            console.log(name);
+            console.log(age);
+            let a = 29;
+            let b = 10;
+            let x = 2;
+            console.log(a+b);
+            console.log(a-b);
+            console.log("the remainder of " + a + " and " + b + " is " + (a % b));
+            console.log('');
+            for(let i=1; i<4; i++){
+                console.log("the product of "+x+" and "+i+" is : "+(x*i));
+            }
+
+            let d = 10;
+            if(d>12){
+                console.log("GOOD MORNING");
+            }
+            else{
+                console.log("TRYING AGAIN");
+            }
+            console.log('');
+
+            let num = [2,1,7,5];
+            console.log(num);
+                console.log('');
+            console.log(num[2]);
+            function TryFunction(){
+                document.getElementById("#1").innerHTML="WELCOME TO JS";
+            }
+
+            function View(){
+                document.getElementById("#2").style.display="none";
+            }
+
+        </script>
+
+    </body>
+</html>
